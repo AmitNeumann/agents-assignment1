@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scenario_2",
+  "timestamp": "2026-11-26T18:53:22",
+  "question": "מה התפקיד הראשון של עמית בצבא?",
+  "end_state": "approved",
+  "message_shown_to_user": "לפי המידע שבידי, התפקיד הראשון של עמית בשירותה ב-Israeli Military Intelligence היה Data Analyst, תפקיד בו עסקה בעבודה טכנית מודיעינית מורכבת ששילבה מספר תחומי מחקר ואנליזה. היא החלה בתפקיד זה באפריל 2021, לאחר תקופת הכשרה צבאית ומקצועית שהחלה בנובמבר 2020.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "לפי המידע שבידי, התפקיד הראשון של עמית בשירותה ב-Israeli Military Intelligence היה Data Analyst, תפקיד בו עסקה בעבודה טכנית מודיעינית מורכבת ששילבה מספר תחומי מחקר ואנליזה. היא החלה בתפקיד זה באפריל 2021, לאחר תקופת הכשרה צבאית ומקצועית שהחלה בנובמבר 2020.",
+      "decision": "approved",
+      "feedback": "The answer is fully grounded in the sources, accurately addresses the question in Hebrew using third-person feminine forms ('עסקה', 'החלה'), follows the style guidelines, and correctly identifies her first role and training period.",
+      "error": null
+    }
+  ]
+}

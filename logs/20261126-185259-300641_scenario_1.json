@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scenario_1",
+  "timestamp": "2026-11-26T18:52:59",
+  "question": "איפה עמית עשתה התמחות ומה היא עשתה שם?",
+  "end_state": "approved",
+  "message_shown_to_user": "עמית ביצעה התמחות כ-Threat Intelligence Analyst בחברת Porsche Digital בין החודשים אפריל 2026 ליוני 2026. במסגרת תפקידה, היא בנתה צינורות אוטומציה מבוססי בינה מלאכותית לאיסוף, סינון והפצה של תובנות מודיעין איומים עבור צוות ה-TI.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "עמית ביצעה התמחות כ-Threat Intelligence Analyst בחברת Porsche Digital בין החודשים אפריל 2026 ליוני 2026. במסגרת תפקידה, היא בנתה צינורות אוטומציה מבוססי בינה מלאכותית לאיסוף, סינון והפצה של תובנות מודיעין איומים עבור צוות ה-TI.",
+      "decision": "approved",
+      "feedback": "The answer is fully grounded in the sources, directly answers the user's question about Amit's internship, follows the required third-person feminine Hebrew style, and correctly uses English names and technical terms.",
+      "error": null
+    }
+  ]
+}

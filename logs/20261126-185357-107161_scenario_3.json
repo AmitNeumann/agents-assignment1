@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scenario_3",
+  "timestamp": "2026-11-26T18:53:57",
+  "question": "באילו שפות תכנות עמית שולטת?",
+  "end_state": "approved",
+  "message_shown_to_user": "לפי המידע שבידי, המקורות אינם כוללים פירוט של שפות התכנות שעמית שולטת בהן. עמית היא סטודנטית למדעי המחשב ב-Reichman University, וניתן לפנות אליה ישירות לקבלת מידע נוסף על כישוריה הטכניים.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "לפי המידע שבידי, המקורות אינם כוללים פירוט של שפות התכנות שעמית שולטת בהן. עמית היא סטודנטית למדעי המחשב ב-Reichman University, וניתן לפנות אליה ישירות לקבלת מידע נוסף על כישוריה הטכניים.",
+      "decision": "approved",
+      "feedback": "The answer correctly follows all criteria: it addresses the missing information using the allowed fallback phrasing, uses third-person feminine Hebrew phrasing, and accurately reflects that programming languages are not mentioned in the sources.",
+      "error": null
+    }
+  ]
+}

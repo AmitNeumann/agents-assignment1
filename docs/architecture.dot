@@ -1,0 +1,39 @@
+digraph G {
+  rankdir=TB; nodesep=0.5; ranksep=0.55; bgcolor="white"; fontname="Helvetica";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#F2F4F7", color="#667085"];
+  edge [fontname="Helvetica", fontsize=10, color="#475467"];
+
+  subgraph cluster_src { label="Background sources"; style="dashed"; color="#98A2B3"; fontsize=11;
+    li [label="me/linkedin.txt"]; su [label="me/summary.txt"]; }
+  ap [label="prompts/actor_system.md"];
+  cp [label="prompts/critic_system.md"];
+
+  user [label="User", shape=ellipse, fillcolor="#FFFFFF"];
+  ui [label="Gradio chat (app.py)\nHebrew, RTL\nhistory = user msgs +\napproved answers only", fillcolor="#E0F2FE", color="#0284C7"];
+  actor [label="Actor (actor.py)\ngemini-3.1-flash-lite\nsystem + background\n+ history + question", fillcolor="#ECFDF3", color="#16A34A"];
+  critic [label="Critic (critic.py)\ngemini-3.5-flash-lite\nstructured output", fillcolor="#FEF3F2", color="#DC2626"];
+  ev [label="Evaluation (Pydantic)\nis_acceptable: bool\nfeedback: str", shape=note, fillcolor="#FFFBEB", color="#D97706"];
+  dec [label="is_acceptable?\nattempt < 3?", shape=diamond, fillcolor="#FFFFFF"];
+  log [label="Audit log\nlogs/*.json\n(every draft, decision,\nfeedback, end state)", shape=cylinder, fillcolor="#F4F3FF", color="#7C3AED"];
+
+  {rank=same; ok; max; err;}
+  ok  [label="EXIT: approved\nanswer shown +\nadded to history", fillcolor="#DCFCE7", color="#16A34A"];
+  max [label="EXIT: max_attempts\n'no approved answer'\nnotice shown", fillcolor="#FEF9C3", color="#CA8A04"];
+  err [label="EXIT: technical_error\nAPI / validation failure\n(never approval)", fillcolor="#FEE2E2", color="#DC2626"];
+
+  user -> ui [label="question"];
+  ui -> actor [label="question + history"];
+  li -> actor; su -> actor; ap -> actor;
+  li -> critic [style=dotted]; su -> critic [style=dotted]; ap -> critic [style=dotted, label="style rules"]; cp -> critic;
+  actor -> critic [label="candidate answer"];
+  critic -> ev [label="parse + validate"];
+  ev -> dec;
+  dec -> ok [label="True", color="#16A34A", fontcolor="#16A34A"];
+  dec -> actor [label="False & attempts left:\nrejected draft + feedback", color="#DC2626", fontcolor="#DC2626", penwidth=2];
+  dec -> max [label="False on attempt 3", color="#CA8A04", fontcolor="#CA8A04"];
+  actor -> err [style=dashed, color="#DC2626", label="call fails"];
+  critic -> err [style=dashed, color="#DC2626", label="call/parse fails"];
+  ok -> ui; max -> ui; err -> ui;
+  dec -> log [style=dotted, arrowhead=none];
+  {rank=same; critic; cp;}
+}

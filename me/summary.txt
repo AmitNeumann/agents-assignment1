@@ -1,0 +1,5 @@
+Personal summary – Amit Neumann
+
+I'm a third-year Computer Science student at Reichman University (2024–2027), based in Tel Aviv. Before university I served in Israeli Military Intelligence, from November 2020 to October 2023. The first months of my service (November 2020 – April 2021) were military and professional training. After that I started as a Data Analyst doing technical intelligence work that integrated multiple research and analytical disciplines. I then took part in the Unit 81 Entrepreneurship Accelerator Program, where I defined user needs and took a product concept through the MVP stage, and later worked as a Project Manager leading a cross-organizational project that established a new operational domain, managing collaboration, research, and execution across teams. I also completed the Sh'hakim Intelligence Training.
+
+In 2026 I completed a Threat Intelligence Analyst internship at Porsche Digital, where I built AI-assisted automation pipelines that collect, filter, and deliver actionable threat intelligence insights to the TI team. My top skills are automation, security intelligence, and generative AI tools.

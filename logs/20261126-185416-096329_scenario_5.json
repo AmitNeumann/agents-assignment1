@@ -1,0 +1,36 @@
+{
+  "scenario_id": "scenario_5",
+  "timestamp": "2026-11-26T18:54:16",
+  "question": "מה עמית לומדת?",
+  "end_state": "max_attempts",
+  "message_shown_to_user": "לא התקבלה תשובה מאושרת במסגרת מגבלת הניסיונות (3). נסו לנסח את השאלה מחדש.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "control-flow test – mock critic",
+  "history_turns_before_question": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "עמית לומדת לתואר ראשון (B.Sc.) במדעי המחשב ב-Reichman University, במסלול שבין השנים 2024–2027.",
+      "decision": "rejected",
+      "feedback": "[control-flow test – mock critic] Automatic rejection to test the max-attempts exit path. This is not a content evaluation.",
+      "error": null
+    },
+    {
+      "attempt": 2,
+      "draft_source": "actor",
+      "candidate_answer": "עמית לומדת לתואר ראשון (B.Sc.) במדעי המחשב ב-Reichman University, במסלול שבין השנים 2024–2027.",
+      "decision": "rejected",
+      "feedback": "[control-flow test – mock critic] Automatic rejection to test the max-attempts exit path. This is not a content evaluation.",
+      "error": null
+    },
+    {
+      "attempt": 3,
+      "draft_source": "actor",
+      "candidate_answer": "עמית לומדת לתואר ראשון (B.Sc.) במדעי המחשב ב-Reichman University, במסלול שבין השנים 2024–2027.",
+      "decision": "rejected",
+      "feedback": "[control-flow test – mock critic] Automatic rejection to test the max-attempts exit path. This is not a content evaluation.",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "scenario_id": "scenario_2",
+  "timestamp": "2026-11-26T18:53:49",
+  "question": "וכמה זמן היא הייתה בתפקיד הזה?",
+  "end_state": "approved",
+  "message_shown_to_user": "עמית שימשה כ-Data Analyst במשך שנה ושישה חודשים, מאפריל 2021 ועד ספטמבר 2022.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "עמית שימשה כ-Data Analyst במשך שנה ושישה חודשים, מאפריל 2021 ועד ספטמבר 2022.",
+      "decision": "approved",
+      "feedback": "The answer correctly follows all criteria: it is well-grounded in the sources (stating the exact duration of 1 year and 6 months from April 2021 to September 2022), directly answers the follow-up question about the previously discussed Data Analyst role, maintains the correct third-person feminine Hebrew phrasing, and adheres to the requested style and constraints.",
+      "error": null
+    }
+  ]
+}

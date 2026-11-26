@@ -1,0 +1,20 @@
+{
+  "scenario_id": "ui",
+  "timestamp": "2026-11-26T19:27:37",
+  "question": "וכמה זמן זה נמשך?",
+  "end_state": "approved",
+  "message_shown_to_user": "ההתמחות של עמית ב-Porsche Digital נמשכה שלושה חודשים.",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "actor",
+      "candidate_answer": "ההתמחות של עמית ב-Porsche Digital נמשכה שלושה חודשים.",
+      "decision": "approved",
+      "feedback": "The answer correctly follows all criteria: it uses third-person feminine forms in Hebrew, directly answers the follow-up question based on the conversation history and sources (stating the 3-month duration from April to June 2026), and remains fully grounded in the provided background sources.",
+      "error": null
+    }
+  ]
+}

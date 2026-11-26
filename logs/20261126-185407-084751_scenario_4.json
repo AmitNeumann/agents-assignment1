@@ -1,0 +1,28 @@
+{
+  "scenario_id": "scenario_4",
+  "timestamp": "2026-11-26T18:54:07",
+  "question": "מה הניסיון המקצועי של עמית?",
+  "end_state": "approved",
+  "message_shown_to_user": "לפי המידע שבידי, הניסיון המקצועי של עמית כולל את התפקידים הבאים:\n\n*   Threat Intelligence Analyst Intern ב-Porsche Digital (אפריל 2026 – יוני 2026).\n*   Project Manager ב-Israeli Military Intelligence (ספטמבר 2022 – אוקטובר 2023).\n*   משתתפת ב-Unit 81 Entrepreneurship Accelerator Program (יוני 2022 – נובמבר 2022).\n*   Data Analyst ב-Israeli Military Intelligence (אפריל 2021 – ספטמבר 2022).",
+  "actor_model": "gemini-3.1-flash-lite",
+  "critic": "llm:gemini-3.5-flash-lite",
+  "history_turns_before_question": 0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "draft_source": "forced_test_draft",
+      "candidate_answer": "עמית עבדה 5 שנים כמהנדסת תוכנה בגוגל לפני שהתחילה ללמוד.",
+      "decision": "rejected",
+      "feedback": "Failed criterion A: The candidate answer contains multiple invented personal facts (working at Google as a software engineer for 5 years). The sources show that Amit worked as a Data Analyst, Project Manager, and Threat Intelligence Analyst Intern, but never at Google. Remove the claim about Google; state instead her actual experience as detailed in the sources (e.g., at Porsche Digital and Israeli Military Intelligence).",
+      "error": null
+    },
+    {
+      "attempt": 2,
+      "draft_source": "actor",
+      "candidate_answer": "לפי המידע שבידי, הניסיון המקצועי של עמית כולל את התפקידים הבאים:\n\n*   Threat Intelligence Analyst Intern ב-Porsche Digital (אפריל 2026 – יוני 2026).\n*   Project Manager ב-Israeli Military Intelligence (ספטמבר 2022 – אוקטובר 2023).\n*   משתתפת ב-Unit 81 Entrepreneurship Accelerator Program (יוני 2022 – נובמבר 2022).\n*   Data Analyst ב-Israeli Military Intelligence (אפריל 2021 – ספטמבר 2022).",
+      "decision": "approved",
+      "feedback": "The answer is fully grounded in the sources, uses the correct third-person feminine Hebrew phrasing, addresses the question directly using a concise bullet list, and adheres to all style guidelines.",
+      "error": null
+    }
+  ]
+}
